@@ -41,7 +41,7 @@
         {
           "name": "Jogo de criado mudo",
           "image": "assets/",
-          "free": true
+          "free": false
         }
       ]
     }
@@ -108,7 +108,7 @@
         {
           "name": "Ferro a vapor portátil",
           "image": "assets/presentes/ferro-de-passar.jpg",
-          "free": true
+          "free": false
         }
       ]
     }
