@@ -242,7 +242,7 @@
         {
           "name": "Porta-tempero rotatório",
           "image": "assets/presentes/porta-tempero-rotatorio.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Kit de potes herméticos de vidro",
