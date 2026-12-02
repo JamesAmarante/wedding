@@ -16,7 +16,7 @@
         {
           "name": "Cama Queen",
           "image": "assets/presentes/cama.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Guarda-roupa",
@@ -34,9 +34,9 @@
           "free": false
         },
         {
-          "name": "Cabeceira de Cama",
+          "name": "Cabeceira de Cama Queen",
           "image": "https://raw.githubusercontent.com/JamesAmarante/wedding/refs/heads/master/assets/headboard.png",
-          "free": true
+          "free": false
         },
         {
           "name": "Jogo de criado mudo",
