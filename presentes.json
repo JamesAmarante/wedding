@@ -21,7 +21,7 @@
         {
           "name": "Guarda-roupa",
           "image": "assets/presentes/guarda-roupa.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Mesa",
