@@ -98,7 +98,7 @@
         {
           "name": "Robô aspirador",
           "image": "assets/presentes/robo-aspirador.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Aspirador vertical",
@@ -294,7 +294,7 @@
         {
           "name": "Faqueiro",
           "image": "assets/presentes/faqueiro.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Jogo de xícaras e pires",
@@ -366,7 +366,7 @@
         {
           "name": "Saia de cama box queen",
           "image": "assets/presentes/saia-de-cama-box-king.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Edredom",
@@ -388,7 +388,7 @@
         {
           "name": "Jogo de toalhas",
           "image": "assets/presentes/jogo-de-toalhas.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Kit banheiro",
@@ -420,7 +420,7 @@
         {
           "name": "Almofadas",
           "image": "assets/presentes/almofadas.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Tapetes",
