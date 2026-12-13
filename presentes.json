@@ -103,7 +103,7 @@
         {
           "name": "Aspirador vertical",
           "image": "https://raw.githubusercontent.com/JamesAmarante/wedding/refs/heads/master/assets/vacuum_cleaner.png",
-          "free": true
+          "free": false
         },
         {
           "name": "Ferro a vapor portátil",
