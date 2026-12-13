@@ -9,6 +9,11 @@
           "free": true
         },
         {
+          "name": "Kit Mesinhas de Canto",
+          "image": "",
+          "free": true
+        },
+        {
           "name": "Painel",
           "image": "assets/presentes/painel.jpg",
           "free": false
