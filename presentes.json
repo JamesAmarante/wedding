@@ -9,6 +9,11 @@
           "free": true
         },
         {
+          "name": "Kit Mesinhas de Canto",
+          "image": "",
+          "free": true
+        },
+        {
           "name": "Painel",
           "image": "assets/presentes/painel.jpg",
           "free": false
@@ -16,12 +21,12 @@
         {
           "name": "Cama Queen",
           "image": "assets/presentes/cama.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Guarda-roupa",
           "image": "assets/presentes/guarda-roupa.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Mesa",
@@ -34,9 +39,9 @@
           "free": false
         },
         {
-          "name": "Cabeceira de Cama",
+          "name": "Cabeceira de Cama Queen",
           "image": "https://raw.githubusercontent.com/JamesAmarante/wedding/refs/heads/master/assets/headboard.png",
-          "free": true
+          "free": false
         },
         {
           "name": "Jogo de criado mudo",
@@ -98,12 +103,12 @@
         {
           "name": "Robô aspirador",
           "image": "assets/presentes/robo-aspirador.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Aspirador vertical",
           "image": "https://raw.githubusercontent.com/JamesAmarante/wedding/refs/heads/master/assets/vacuum_cleaner.png",
-          "free": true
+          "free": false
         },
         {
           "name": "Ferro a vapor portátil",
@@ -242,7 +247,7 @@
         {
           "name": "Porta-tempero rotatório",
           "image": "assets/presentes/porta-tempero-rotatorio.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Kit de potes herméticos de vidro",
@@ -292,9 +297,9 @@
           "free": false
         },
         {
-          "name": "Faqueiro",
+          "name": "Faqueiro Inox",
           "image": "assets/presentes/faqueiro.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Jogo de xícaras e pires",
@@ -366,7 +371,7 @@
         {
           "name": "Saia de cama box queen",
           "image": "assets/presentes/saia-de-cama-box-king.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Edredom",
@@ -388,7 +393,7 @@
         {
           "name": "Jogo de toalhas",
           "image": "assets/presentes/jogo-de-toalhas.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Kit banheiro",
@@ -420,7 +425,7 @@
         {
           "name": "Almofadas",
           "image": "assets/presentes/almofadas.jpg",
-          "free": true
+          "free": false
         },
         {
           "name": "Tapetes",
